@@ -1,0 +1,61 @@
+{
+  "channel": {
+    "title": "Kai 的學習 Podcast",
+    "description": "Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。",
+    "author": "Kai",
+    "language": "zh-tw",
+    "category": "Education",
+    "image": "cover.png",
+    "site_url": "https://guah123.github.io/kai-pod-fr89k929k6bc/"
+  },
+  "episodes": [
+    {
+      "id": "gradprep-w1",
+      "title": "［資管 W1］機率與排列組合",
+      "bot": "GradPrep",
+      "description": "台大資管推甄・機率統計 W1：機率基本概念與排列組合。由 GradPrep 製作。",
+      "file": "episodes/gradprep-w1.mp3",
+      "pub_date": "2026-12-07T20:43:00+08:00",
+      "duration_seconds": 1120.078,
+      "notebook_url": "https://notebook.google.com/notebook/d591b5ae-fd13-4f67-99bb-73c7633329e1",
+      "sha256": "1ba2350ad79fde621fe1d7b0a445f78863e5341c39df7c29f39ab1d99a0aaca0",
+      "guid": "sha256-1ba2350ad79fde621fe1d7b0a445f78863e5341c39df7c29f39ab1d99a0aaca0"
+    },
+    {
+      "id": "gradprep-w2",
+      "title": "［資管 W2］條件機率與獨立迷思",
+      "bot": "GradPrep",
+      "description": "台大資管推甄・機率統計 W2：條件機率與獨立。由 GradPrep 製作。",
+      "file": "episodes/gradprep-w2.mp3",
+      "pub_date": "2026-12-14T22:14:19+08:00",
+      "duration_seconds": 1522.86,
+      "notebook_url": "https://notebook.google.com/notebook/49ccbd00-3516-4e08-8399-3c2842937495",
+      "sha256": "948d9a52a31c8c6d9a23e1df616a877d50da678d2927cb15c9b54b6a206567f2",
+      "guid": "sha256-948d9a52a31c8c6d9a23e1df616a877d50da678d2927cb15c9b54b6a206567f2"
+    },
+    {
+      "id": "jpcoach-w1",
+      "title": "［日文 W1］日常動作・超商・咖啡廳",
+      "bot": "JPCoach",
+      "description": "日文 W1：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。",
+      "file": "episodes/jpcoach-w1.mp3",
+      "pub_date": "2026-12-14T23:32:51+08:00",
+      "duration_seconds": 1400.738,
+      "notebook_url": "https://notebook.google.com/notebook/9e851e3a-6d47-4fdf-87c2-dc6c1a90c18d",
+      "sha256": "7488a37d7b290d1a369384070dca12557a51fda02577a0f492713373fdde698c",
+      "guid": "sha256-7488a37d7b290d1a369384070dca12557a51fda02577a0f492713373fdde698c"
+    },
+    {
+      "id": "gradprep-w3",
+      "title": "［資管 W3］九成準卻沒生病（貝氏定理）",
+      "bot": "GradPrep",
+      "description": "台大資管推甄・機率統計 W3：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。",
+      "file": "episodes/gradprep-w3.mp3",
+      "pub_date": "2026-12-15T02:21:10+08:00",
+      "duration_seconds": 1269.786,
+      "notebook_url": "https://notebook.google.com/notebook/991266a1-4e73-4639-942b-f25929d22e26",
+      "sha256": "1c7d6656c6b2bf73caeec20ef726bec7b3648a7d47f270db026ced3bd135b221",
+      "guid": "sha256-1c7d6656c6b2bf73caeec20ef726bec7b3648a7d47f270db026ced3bd135b221"
+    }
+  ]
+}
