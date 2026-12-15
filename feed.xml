@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:57:49 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:58:58 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>［日文 W2］日常動作（東京自由行高頻日文動詞）</title>
+      <description>日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
+NotebookLM 筆記本：https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845</description>
+      <itunes:summary>日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
+NotebookLM 筆記本：https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261216-002416-cde8ce6c.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261216-002416-cde8ce6c.mp3" length="14682729" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0</guid>
+      <pubDate>Wed, 16 Dec 2026 00:24:16 +0800</pubDate>
+      <itunes:duration>0:20:24</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>［資管 W3］九成準卻沒生病（貝氏定理）</title>
       <description>台大資管推甄・機率統計 W3：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。

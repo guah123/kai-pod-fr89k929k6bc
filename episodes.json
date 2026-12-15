@@ -56,6 +56,19 @@
       "notebook_url": "https://notebook.google.com/notebook/991266a1-4e73-4639-942b-f25929d22e26",
       "sha256": "1c7d6656c6b2bf73caeec20ef726bec7b3648a7d47f270db026ced3bd135b221",
       "guid": "sha256-1c7d6656c6b2bf73caeec20ef726bec7b3648a7d47f270db026ced3bd135b221"
+    },
+    {
+      "id": "jpcoach-20261216-002416-cde8ce6c",
+      "title": "［日文 W2］日常動作（東京自由行高頻日文動詞）",
+      "bot": "JPCoach",
+      "description": "日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。",
+      "file": "episodes/jpcoach-20261216-002416-cde8ce6c.mp3",
+      "pub_date": "2026-12-16T00:24:16+08:00",
+      "duration_seconds": 1223.523,
+      "guid": "sha256-cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0",
+      "sha256": "cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0",
+      "source_sha256": "cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0",
+      "notebook_url": "https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845"
     }
   ]
 }
