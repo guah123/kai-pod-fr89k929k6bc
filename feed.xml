@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:43:30 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:01:05 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>理財小課 第25堂｜通膨＝錢變薄</title>
+      <description>用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。 （由 理財顧問 製作）</description>
+      <itunes:summary>用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。 （由 理財顧問 製作）</itunes:summary>
+      <itunes:author>理財顧問</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-1ef13a-20261216-130033-46821b24.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-1ef13a-20261216-130033-46821b24.mp3" length="3316236" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-46821b24cc84cb8226730bb1e1c7387108b3fb017106d05ff7521a84a8ba3001</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:33 +0800</pubDate>
+      <itunes:duration>0:04:36</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>日文 W3 餐廳點餐</title>
       <description>16 個餐廳點餐單字與文法，開頭複習第二集三重點 （由 JPCoach 製作）

@@ -94,6 +94,18 @@
       "sha256": "06389fca13a628b4c43bbf319cb217c9545ca3d668dbed575809fb3ae6c9099e",
       "source_sha256": "06389fca13a628b4c43bbf319cb217c9545ca3d668dbed575809fb3ae6c9099e",
       "notebook_url": "https://notebook.google.com/notebook/ebd471cb-e44d-4eae-adcc-2d753708b925"
+    },
+    {
+      "id": "bot-1ef13a-20261216-130033-46821b24",
+      "title": "理財小課 第25堂｜通膨＝錢變薄",
+      "bot": "理財顧問",
+      "description": "用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。",
+      "file": "episodes/bot-1ef13a-20261216-130033-46821b24.mp3",
+      "pub_date": "2026-12-16T13:00:33+08:00",
+      "duration_seconds": 276.323,
+      "guid": "sha256-46821b24cc84cb8226730bb1e1c7387108b3fb017106d05ff7521a84a8ba3001",
+      "sha256": "46821b24cc84cb8226730bb1e1c7387108b3fb017106d05ff7521a84a8ba3001",
+      "source_sha256": "46821b24cc84cb8226730bb1e1c7387108b3fb017106d05ff7521a84a8ba3001"
     }
   ]
 }
