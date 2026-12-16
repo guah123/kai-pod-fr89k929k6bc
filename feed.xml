@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:58:58 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:40:40 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>2026 台北馬半馬攻略</title>
+      <description>初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘） （由 運動健康 製作）</description>
+      <itunes:summary>初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘） （由 運動健康 製作）</itunes:summary>
+      <itunes:author>運動健康</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-7f5b2c-20261216-094038-ee7fa3d3.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-7f5b2c-20261216-094038-ee7fa3d3.mp3" length="15577998" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671</guid>
+      <pubDate>Wed, 16 Dec 2026 09:40:38 +0800</pubDate>
+      <itunes:duration>0:21:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>［日文 W2］日常動作（東京自由行高頻日文動詞）</title>
       <description>日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。

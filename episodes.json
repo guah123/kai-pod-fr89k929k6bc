@@ -69,6 +69,18 @@
       "sha256": "cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0",
       "source_sha256": "cde8ce6c876fed5abf27033437b7f3a517ed880e06cb83720e38f3825bb0ddd0",
       "notebook_url": "https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845"
+    },
+    {
+      "id": "bot-7f5b2c-20261216-094038-ee7fa3d3",
+      "title": "2026 台北馬半馬攻略",
+      "bot": "運動健康",
+      "description": "初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘）",
+      "file": "episodes/bot-7f5b2c-20261216-094038-ee7fa3d3.mp3",
+      "pub_date": "2026-12-16T09:40:38+08:00",
+      "duration_seconds": 1298.129,
+      "guid": "sha256-ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671",
+      "sha256": "ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671",
+      "source_sha256": "ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671"
     }
   ]
 }
