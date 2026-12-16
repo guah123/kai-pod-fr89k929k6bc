@@ -81,6 +81,19 @@
       "guid": "sha256-ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671",
       "sha256": "ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671",
       "source_sha256": "ee7fa3d32900d28c615a1d6e16ae1925c4a52353cb8c5053c1946bf5749e3671"
+    },
+    {
+      "id": "jpcoach-20261216-094328-06389fca",
+      "title": "日文 W3 餐廳點餐",
+      "bot": "JPCoach",
+      "description": "16 個餐廳點餐單字與文法，開頭複習第二集三重點",
+      "file": "episodes/jpcoach-20261216-094328-06389fca.mp3",
+      "pub_date": "2026-12-16T09:43:28+08:00",
+      "duration_seconds": 1076.846,
+      "guid": "sha256-06389fca13a628b4c43bbf319cb217c9545ca3d668dbed575809fb3ae6c9099e",
+      "sha256": "06389fca13a628b4c43bbf319cb217c9545ca3d668dbed575809fb3ae6c9099e",
+      "source_sha256": "06389fca13a628b4c43bbf319cb217c9545ca3d668dbed575809fb3ae6c9099e",
+      "notebook_url": "https://notebook.google.com/notebook/ebd471cb-e44d-4eae-adcc-2d753708b925"
     }
   ]
 }
