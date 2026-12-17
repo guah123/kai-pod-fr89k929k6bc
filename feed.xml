@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:00:26 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:58:25 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>日文 W4｜交通</title>
+      <description>搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8549-262d2b3ff93b</description>
+      <itunes:summary>搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8549-262d2b3ff93b</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261217-235822-22a40977.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261217-235822-22a40977.mp3" length="18171957" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-22a4097750ff211a616f5c5f0a65da2961d96cfc51287b8acd81e12365639b3b</guid>
+      <pubDate>Thu, 17 Dec 2026 23:58:22 +0800</pubDate>
+      <itunes:duration>0:25:14</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>FDE｜Docker 與 Cloud Run 部署入門</title>
       <description>從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。 （由 FDE 起步 製作）</description>

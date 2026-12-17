@@ -142,6 +142,19 @@
       "guid": "sha256-ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377",
       "sha256": "ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377",
       "source_sha256": "ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377"
+    },
+    {
+      "id": "jpcoach-20261217-235822-22a40977",
+      "title": "日文 W4｜交通",
+      "bot": "JPCoach",
+      "description": "搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。",
+      "file": "episodes/jpcoach-20261217-235822-22a40977.mp3",
+      "pub_date": "2026-12-17T23:58:22+08:00",
+      "duration_seconds": 1514.292,
+      "guid": "sha256-22a4097750ff211a616f5c5f0a65da2961d96cfc51287b8acd81e12365639b3b",
+      "sha256": "22a4097750ff211a616f5c5f0a65da2961d96cfc51287b8acd81e12365639b3b",
+      "source_sha256": "22a4097750ff211a616f5c5f0a65da2961d96cfc51287b8acd81e12365639b3b",
+      "notebook_url": "https://notebook.google.com/notebook/ff502032-89d1-4532-8549-262d2b3ff93b"
     }
   ]
 }
