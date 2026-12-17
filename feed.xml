@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:32:35 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:23:55 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Docker 與 Cloud Run 部署入門</title>
+      <description>從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。 （由 FDE 起步 製作）</description>
+      <itunes:summary>從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。 （由 FDE 起步 製作）</itunes:summary>
+      <itunes:author>FDE 起步</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/fde-20261217-222352-ac3f9ce0.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/fde-20261217-222352-ac3f9ce0.mp3" length="23336469" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377</guid>
+      <pubDate>Thu, 17 Dec 2026 22:23:52 +0800</pubDate>
+      <itunes:duration>0:24:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>理財小課 第26堂｜定期定額：跌的時候別停扣</title>
       <description>11 月台股大跌、0050 扣款戶數少了 1.8 萬戶，用白話聊定期定額怎麼把平均成本拉低，最後附一題小測驗。 （由 理財顧問 製作）</description>

@@ -130,6 +130,18 @@
       "guid": "sha256-41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f",
       "sha256": "41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f",
       "source_sha256": "41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f"
+    },
+    {
+      "id": "fde-20261217-222352-ac3f9ce0",
+      "title": "Docker 與 Cloud Run 部署入門",
+      "bot": "FDE 起步",
+      "description": "從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。",
+      "file": "episodes/fde-20261217-222352-ac3f9ce0.mp3",
+      "pub_date": "2026-12-17T22:23:52+08:00",
+      "duration_seconds": 1458.495,
+      "guid": "sha256-ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377",
+      "sha256": "ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377",
+      "source_sha256": "ac3f9ce0065d9b8a5ff4efdfef4ec29223f45052d0cafa819623f11615c6d377"
     }
   ]
 }
