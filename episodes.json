@@ -11,7 +11,7 @@
   "episodes": [
     {
       "id": "gradprep-w1",
-      "title": "［資管 W1］機率與排列組合",
+      "title": "資管 W1｜機率與排列組合",
       "bot": "GradPrep",
       "description": "台大資管推甄・機率統計 W1：機率基本概念與排列組合。由 GradPrep 製作。",
       "file": "episodes/gradprep-w1.mp3",
@@ -23,7 +23,7 @@
     },
     {
       "id": "gradprep-w2",
-      "title": "［資管 W2］條件機率與獨立迷思",
+      "title": "資管 W2｜條件機率與獨立迷思",
       "bot": "GradPrep",
       "description": "台大資管推甄・機率統計 W2：條件機率與獨立。由 GradPrep 製作。",
       "file": "episodes/gradprep-w2.mp3",
@@ -35,7 +35,7 @@
     },
     {
       "id": "jpcoach-w1",
-      "title": "［日文 W1］日常動作・超商・咖啡廳",
+      "title": "日文 W1｜日常動作・超商・咖啡廳",
       "bot": "JPCoach",
       "description": "日文 W1：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。",
       "file": "episodes/jpcoach-w1.mp3",
@@ -47,7 +47,7 @@
     },
     {
       "id": "gradprep-w3",
-      "title": "［資管 W3］九成準卻沒生病（貝氏定理）",
+      "title": "資管 W3｜九成準卻沒生病（貝氏定理）",
       "bot": "GradPrep",
       "description": "台大資管推甄・機率統計 W3：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。",
       "file": "episodes/gradprep-w3.mp3",
@@ -59,7 +59,7 @@
     },
     {
       "id": "jpcoach-20261216-002416-cde8ce6c",
-      "title": "［日文 W2］日常動作（東京自由行高頻日文動詞）",
+      "title": "日文 W2｜日常動作（東京自由行高頻日文動詞）",
       "bot": "JPCoach",
       "description": "日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。",
       "file": "episodes/jpcoach-20261216-002416-cde8ce6c.mp3",
@@ -72,7 +72,7 @@
     },
     {
       "id": "bot-7f5b2c-20261216-094038-ee7fa3d3",
-      "title": "2026 台北馬半馬攻略",
+      "title": "跑步｜2026 台北馬半馬攻略",
       "bot": "運動健康",
       "description": "初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘）",
       "file": "episodes/bot-7f5b2c-20261216-094038-ee7fa3d3.mp3",
@@ -84,7 +84,7 @@
     },
     {
       "id": "jpcoach-20261216-094328-06389fca",
-      "title": "日文 W3 餐廳點餐",
+      "title": "日文 W3｜餐廳點餐",
       "bot": "JPCoach",
       "description": "16 個餐廳點餐單字與文法，開頭複習第二集三重點",
       "file": "episodes/jpcoach-20261216-094328-06389fca.mp3",
@@ -97,7 +97,7 @@
     },
     {
       "id": "bot-1ef13a-20261216-130033-46821b24",
-      "title": "理財小課 第25堂｜通膨＝錢變薄",
+      "title": "理財 25｜通膨＝錢變薄",
       "bot": "理財顧問",
       "description": "用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。",
       "file": "episodes/bot-1ef13a-20261216-130033-46821b24.mp3",
@@ -109,7 +109,7 @@
     },
     {
       "id": "bot-7f5b2c-20261217-105141-94431817",
-      "title": "台北馬賽前生存指南：領物、衣保袋、穿著與當天流程",
+      "title": "跑步｜台北馬賽前生存指南：領物、衣保袋、穿著與當天流程",
       "bot": "運動健康",
       "description": "2026 台北馬半馬規定短版：物資領取、衣物保管袋、穿著、起跑與完賽流程",
       "file": "episodes/bot-7f5b2c-20261217-105141-94431817.mp3",
@@ -121,7 +121,7 @@
     },
     {
       "id": "bot-1ef13a-20261217-123226-41ee1a0a",
-      "title": "理財小課 第26堂｜定期定額：跌的時候別停扣",
+      "title": "理財 26｜定期定額：跌的時候別停扣",
       "bot": "理財顧問",
       "description": "11 月台股大跌、0050 扣款戶數少了 1.8 萬戶，用白話聊定期定額怎麼把平均成本拉低，最後附一題小測驗。",
       "file": "episodes/bot-1ef13a-20261217-123226-41ee1a0a.mp3",
@@ -133,7 +133,7 @@
     },
     {
       "id": "fde-20261217-222352-ac3f9ce0",
-      "title": "Docker 與 Cloud Run 部署入門",
+      "title": "FDE｜Docker 與 Cloud Run 部署入門",
       "bot": "FDE 起步",
       "description": "從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。",
       "file": "episodes/fde-20261217-222352-ac3f9ce0.mp3",
