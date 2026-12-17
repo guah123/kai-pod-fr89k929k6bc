@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 16 Dec 2026 13:01:05 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:51:44 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>台北馬賽前生存指南：領物、衣保袋、穿著與當天流程</title>
+      <description>2026 台北馬半馬規定短版：物資領取、衣物保管袋、穿著、起跑與完賽流程 （由 運動健康 製作）</description>
+      <itunes:summary>2026 台北馬半馬規定短版：物資領取、衣物保管袋、穿著、起跑與完賽流程 （由 運動健康 製作）</itunes:summary>
+      <itunes:author>運動健康</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-7f5b2c-20261217-105141-94431817.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-7f5b2c-20261217-105141-94431817.mp3" length="3861139" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-944318170f7352d21ba1185e228674b990f0bd4cc9749999c62b96dc16d2c773</guid>
+      <pubDate>Thu, 17 Dec 2026 10:51:41 +0800</pubDate>
+      <itunes:duration>0:05:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>理財小課 第25堂｜通膨＝錢變薄</title>
       <description>用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。 （由 理財顧問 製作）</description>
