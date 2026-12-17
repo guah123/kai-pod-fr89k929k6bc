@@ -118,6 +118,18 @@
       "guid": "sha256-944318170f7352d21ba1185e228674b990f0bd4cc9749999c62b96dc16d2c773",
       "sha256": "944318170f7352d21ba1185e228674b990f0bd4cc9749999c62b96dc16d2c773",
       "source_sha256": "944318170f7352d21ba1185e228674b990f0bd4cc9749999c62b96dc16d2c773"
+    },
+    {
+      "id": "bot-1ef13a-20261217-123226-41ee1a0a",
+      "title": "理財小課 第26堂｜定期定額：跌的時候別停扣",
+      "bot": "理財顧問",
+      "description": "11 月台股大跌、0050 扣款戶數少了 1.8 萬戶，用白話聊定期定額怎麼把平均成本拉低，最後附一題小測驗。",
+      "file": "episodes/bot-1ef13a-20261217-123226-41ee1a0a.mp3",
+      "pub_date": "2026-12-17T12:32:26+08:00",
+      "duration_seconds": 277.42,
+      "guid": "sha256-41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f",
+      "sha256": "41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f",
+      "source_sha256": "41ee1a0aa5f9cece6ad052472f4fb21d4939ef619dad7ee1bbf082536e45084f"
     }
   ]
 }
