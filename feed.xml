@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:58:25 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:14:29 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>資管 網路 1｜封包怎麼寄到 Google</title>
+      <description>從零認識網路：封包、分層、IP 和 MAC 位址、延遲，跟著封包從筆電走到 Google。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/a127a0fa-97dc-41a1-8f03-b1e233446eed</description>
+      <itunes:summary>從零認識網路：封包、分層、IP 和 MAC 位址、延遲，跟著封包從筆電走到 Google。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/a127a0fa-97dc-41a1-8f03-b1e233446eed</itunes:summary>
+      <itunes:author>GradPrep</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261218-001426-dd021b57.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261218-001426-dd021b57.mp3" length="15242899" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-dd021b5737065eeea2fc29f2a5620fd394866514d99a4586b5013b1abda49483</guid>
+      <pubDate>Fri, 18 Dec 2026 00:14:26 +0800</pubDate>
+      <itunes:duration>0:21:10</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>日文 W4｜交通</title>
       <description>搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。 （由 JPCoach 製作）
