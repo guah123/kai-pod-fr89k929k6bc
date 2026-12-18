@@ -168,6 +168,18 @@
       "sha256": "dd021b5737065eeea2fc29f2a5620fd394866514d99a4586b5013b1abda49483",
       "source_sha256": "dd021b5737065eeea2fc29f2a5620fd394866514d99a4586b5013b1abda49483",
       "notebook_url": "https://notebook.google.com/notebook/a127a0fa-97dc-41a1-8f03-b1e233446eed"
+    },
+    {
+      "id": "bot-1ef13a-20261218-123906-3557eec2",
+      "title": "理財 27｜央行升息半碼：對你的錢有什麼影響",
+      "bot": "理財顧問",
+      "description": "台灣央行終結連 10 凍、升息半碼，白話聊重貼現率與利率變高對房貸、定存與投資的影響，最後附小測驗與 3 題主動回憶。",
+      "file": "episodes/bot-1ef13a-20261218-123906-3557eec2.mp3",
+      "pub_date": "2026-12-18T12:39:06+08:00",
+      "duration_seconds": 384.836,
+      "guid": "sha256-3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
+      "sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
+      "source_sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926"
     }
   ]
 }
