@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:39:11 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:26:38 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step</title>
+      <description>把看得懂的英文講出口：用 Point、Reason、Next step 三步骨架回報進度，練 issue／question 選字、動詞句型與漏受詞，卡住停三秒不切中文。結尾 3 題主動回憶，每題後 15 秒空白。 （由 ENCoach 製作）</description>
+      <itunes:summary>把看得懂的英文講出口：用 Point、Reason、Next step 三步骨架回報進度，練 issue／question 選字、動詞句型與漏受詞，卡住停三秒不切中文。結尾 3 題主動回憶，每題後 15 秒空白。 （由 ENCoach 製作）</itunes:summary>
+      <itunes:author>ENCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/encoach-20261219-192448-e7d4f80f.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/encoach-20261219-192448-e7d4f80f.mp3" length="6638071" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-e7d4f80f18571bb1a020a998445e867b275950d0ad2b7c3336a9536604d02f67</guid>
+      <pubDate>Sat, 19 Dec 2026 19:24:48 +0800</pubDate>
+      <itunes:duration>0:09:13</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>理財 27｜央行升息半碼：對你的錢有什麼影響</title>
       <description>台灣央行終結連 10 凍、升息半碼，白話聊重貼現率與利率變高對房貸、定存與投資的影響，最後附小測驗與 3 題主動回憶。 （由 理財顧問 製作）</description>

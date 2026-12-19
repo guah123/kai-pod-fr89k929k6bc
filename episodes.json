@@ -180,6 +180,18 @@
       "guid": "sha256-3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
       "sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
       "source_sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926"
+    },
+    {
+      "id": "encoach-20261219-192448-e7d4f80f",
+      "title": "英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step",
+      "bot": "ENCoach",
+      "description": "把看得懂的英文講出口：用 Point、Reason、Next step 三步骨架回報進度，練 issue／question 選字、動詞句型與漏受詞，卡住停三秒不切中文。結尾 3 題主動回憶，每題後 15 秒空白。",
+      "file": "episodes/encoach-20261219-192448-e7d4f80f.mp3",
+      "pub_date": "2026-12-19T19:24:48+08:00",
+      "duration_seconds": 553.143,
+      "guid": "sha256-e7d4f80f18571bb1a020a998445e867b275950d0ad2b7c3336a9536604d02f67",
+      "sha256": "e7d4f80f18571bb1a020a998445e867b275950d0ad2b7c3336a9536604d02f67",
+      "source_sha256": "e7d4f80f18571bb1a020a998445e867b275950d0ad2b7c3336a9536604d02f67"
     }
   ]
 }
