@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:16:40 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:18:44 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>資管 網路 2｜DNS／HTTP 怎麼運作</title>
+      <description>用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/7518eae3-b637-4938-abbb-a699be29c064</description>
+      <itunes:summary>用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/7518eae3-b637-4938-abbb-a699be29c064</itunes:summary>
+      <itunes:author>GradPrep</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261221-201824-77a67808.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261221-201824-77a67808.mp3" length="18198821" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-77a67808cb6f5cebc38ff45d68cabe54dbee8b391c60fe50e4e06afa2093f4be</guid>
+      <pubDate>Mon, 21 Dec 2026 20:18:24 +0800</pubDate>
+      <itunes:duration>0:18:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step</title>
       <description>用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）

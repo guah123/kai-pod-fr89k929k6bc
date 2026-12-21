@@ -193,6 +193,19 @@
       "sha256": "42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e",
       "source_sha256": "42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e",
       "notebook_url": "https://notebook.google.com/notebook/00937faa-5148-4319-ae00-dfcfbb81d1a7"
+    },
+    {
+      "id": "gradprep-20261221-201824-77a67808",
+      "title": "資管 網路 2｜DNS／HTTP 怎麼運作",
+      "bot": "GradPrep",
+      "description": "用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。",
+      "file": "episodes/gradprep-20261221-201824-77a67808.mp3",
+      "pub_date": "2026-12-21T20:18:24+08:00",
+      "duration_seconds": 1137.398,
+      "guid": "sha256-77a67808cb6f5cebc38ff45d68cabe54dbee8b391c60fe50e4e06afa2093f4be",
+      "sha256": "77a67808cb6f5cebc38ff45d68cabe54dbee8b391c60fe50e4e06afa2093f4be",
+      "source_sha256": "77a67808cb6f5cebc38ff45d68cabe54dbee8b391c60fe50e4e06afa2093f4be",
+      "notebook_url": "https://notebook.google.com/notebook/7518eae3-b637-4938-abbb-a699be29c064"
     }
   ]
 }
