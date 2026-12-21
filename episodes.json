@@ -219,6 +219,19 @@
       "sha256": "986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7",
       "source_sha256": "986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7",
       "notebook_url": "https://notebook.google.com/notebook/c7e7b152-2330-4f2e-8162-8e8530a36e35"
+    },
+    {
+      "id": "encoach-20261221-215344-03ed1b63",
+      "title": "C2 英文｜工作：精準動詞、句型控制與戒掉口說結巴",
+      "bot": "ENCoach",
+      "description": "全英文為主的第二集（少量中文點破易混語感）：expect/want/need 動詞句型與實戰改錯、升級泛用簡單動詞名詞、拆解結巴與重複起頭的成因與練法，結尾含三題主動回憶與 15 秒空白。",
+      "file": "episodes/encoach-20261221-215344-03ed1b63.mp3",
+      "pub_date": "2026-12-21T21:53:44+08:00",
+      "duration_seconds": 1153.672,
+      "guid": "sha256-03ed1b6363ec1aa0244f8c767d3f6805028f4d4a0e58c80ae4c2bf61c56a34e8",
+      "sha256": "03ed1b6363ec1aa0244f8c767d3f6805028f4d4a0e58c80ae4c2bf61c56a34e8",
+      "source_sha256": "03ed1b6363ec1aa0244f8c767d3f6805028f4d4a0e58c80ae4c2bf61c56a34e8",
+      "notebook_url": "https://notebook.google.com/notebook/881fc35e-1d05-42e1-90be-e2a033938bb7"
     }
   ]
 }
