@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:26:51 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:37:12 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A5 日文｜逛街・藥妝</title>
+      <description>藥妝店、服飾店、結帳三段會話：12 個好用單字、2 個實用句型，開頭複習第四集，結尾三題主動回憶。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/c7e7b152-2330-4f2e-8162-8e8530a36e35</description>
+      <itunes:summary>藥妝店、服飾店、結帳三段會話：12 個好用單字、2 個實用句型，開頭複習第四集，結尾三題主動回憶。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/c7e7b152-2330-4f2e-8162-8e8530a36e35</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261221-213709-986879e4.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261221-213709-986879e4.mp3" length="13324780" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7</guid>
+      <pubDate>Mon, 21 Dec 2026 21:37:09 +0800</pubDate>
+      <itunes:duration>0:18:30</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>B5 資管｜網路：DNS／HTTP 怎麼運作</title>
       <description>用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
