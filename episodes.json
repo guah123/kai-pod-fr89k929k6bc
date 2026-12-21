@@ -208,19 +208,6 @@
       "notebook_url": "https://notebook.google.com/notebook/7518eae3-b637-4938-abbb-a699be29c064"
     },
     {
-      "id": "jpcoach-20261221-213709-986879e4",
-      "title": "A5 日文｜逛街・藥妝",
-      "bot": "JPCoach",
-      "description": "藥妝店、服飾店、結帳三段會話：12 個好用單字、2 個實用句型，開頭複習第四集，結尾三題主動回憶。",
-      "file": "episodes/jpcoach-20261221-213709-986879e4.mp3",
-      "pub_date": "2026-12-21T21:37:09+08:00",
-      "duration_seconds": 1110.361,
-      "guid": "sha256-986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7",
-      "sha256": "986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7",
-      "source_sha256": "986879e4b9f07bf7f1ac0772c6c7d281609a6d73bc53d7cb01397d492f6047a7",
-      "notebook_url": "https://notebook.google.com/notebook/c7e7b152-2330-4f2e-8162-8e8530a36e35"
-    },
-    {
       "id": "encoach-20261221-215344-03ed1b63",
       "title": "C2 英文｜工作：精準動詞、句型控制與戒掉口說結巴",
       "bot": "ENCoach",
@@ -235,7 +222,7 @@
     },
     {
       "id": "jpcoach-20261221-220232-e8b67555",
-      "title": "A6 日文｜逛街・藥妝（重製版）",
+      "title": "A5 日文｜逛街・藥妝",
       "bot": "JPCoach",
       "description": "重製版：先慢速教完 12 個單字和例句再播三段對話，對話不塞生字，結尾三題主動回憶。",
       "file": "episodes/jpcoach-20261221-220232-e8b67555.mp3",
