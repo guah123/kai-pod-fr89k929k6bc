@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:39:42 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:16:40 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step</title>
+      <description>用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/00937faa-5148-4319-ae00-dfcfbb81d1a7</description>
+      <itunes:summary>用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/00937faa-5148-4319-ae00-dfcfbb81d1a7</itunes:summary>
+      <itunes:author>ENCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/encoach-20261219-200901-42dfdf42.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/encoach-20261219-200901-42dfdf42.mp3" length="11238548" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e</guid>
+      <pubDate>Sat, 19 Dec 2026 20:09:01 +0800</pubDate>
+      <itunes:duration>0:15:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>理財 27｜央行升息半碼：對你的錢有什麼影響</title>
       <description>台灣央行終結連 10 凍、升息半碼，白話聊重貼現率與利率變高對房貸、定存與投資的影響，最後附小測驗與 3 題主動回憶。 （由 理財顧問 製作）</description>

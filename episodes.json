@@ -180,6 +180,19 @@
       "guid": "sha256-3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
       "sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926",
       "source_sha256": "3557eec26bc4b6223dd7bf04f6e145102476a0c744295963cea8ed010bcaf926"
+    },
+    {
+      "id": "encoach-20261219-200901-42dfdf42",
+      "title": "英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step",
+      "bot": "ENCoach",
+      "description": "用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。",
+      "file": "episodes/encoach-20261219-200901-42dfdf42.mp3",
+      "pub_date": "2026-12-19T20:09:01+08:00",
+      "duration_seconds": 936.516,
+      "guid": "sha256-42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e",
+      "sha256": "42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e",
+      "source_sha256": "42dfdf42fbb19528e7c98f88634cc342254b7a26b17383c7883d6aac09aba25e",
+      "notebook_url": "https://notebook.google.com/notebook/00937faa-5148-4319-ae00-dfcfbb81d1a7"
     }
   ]
 }
