@@ -232,6 +232,19 @@
       "sha256": "03ed1b6363ec1aa0244f8c767d3f6805028f4d4a0e58c80ae4c2bf61c56a34e8",
       "source_sha256": "03ed1b6363ec1aa0244f8c767d3f6805028f4d4a0e58c80ae4c2bf61c56a34e8",
       "notebook_url": "https://notebook.google.com/notebook/881fc35e-1d05-42e1-90be-e2a033938bb7"
+    },
+    {
+      "id": "jpcoach-20261221-220232-e8b67555",
+      "title": "A6 日文｜逛街・藥妝（重製版）",
+      "bot": "JPCoach",
+      "description": "重製版：先慢速教完 12 個單字和例句再播三段對話，對話不塞生字，結尾三題主動回憶。",
+      "file": "episodes/jpcoach-20261221-220232-e8b67555.mp3",
+      "pub_date": "2026-12-21T22:02:32+08:00",
+      "duration_seconds": 1237.891,
+      "guid": "sha256-e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f",
+      "sha256": "e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f",
+      "source_sha256": "e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f",
+      "notebook_url": "https://notebook.google.com/notebook/e1024b64-ed50-4acb-a259-6141fc137af5"
     }
   ]
 }

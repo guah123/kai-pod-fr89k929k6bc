@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:54:40 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:02:35 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A6 日文｜逛街・藥妝（重製版）</title>
+      <description>重製版：先慢速教完 12 個單字和例句再播三段對話，對話不塞生字，結尾三題主動回憶。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/e1024b64-ed50-4acb-a259-6141fc137af5</description>
+      <itunes:summary>重製版：先慢速教完 12 個單字和例句再播三段對話，對話不塞生字，結尾三題主動回憶。 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/e1024b64-ed50-4acb-a259-6141fc137af5</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261221-220232-e8b67555.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261221-220232-e8b67555.mp3" length="14855137" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f</guid>
+      <pubDate>Mon, 21 Dec 2026 22:02:32 +0800</pubDate>
+      <itunes:duration>0:20:38</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>C2 英文｜工作：精準動詞、句型控制與戒掉口說結巴</title>
       <description>全英文為主的第二集（少量中文點破易混語感）：expect/want/need 動詞句型與實戰改錯、升級泛用簡單動詞名詞、拆解結巴與重複起頭的成因與練法，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）
