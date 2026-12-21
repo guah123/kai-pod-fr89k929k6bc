@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:18:44 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:26:51 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -23,7 +23,7 @@
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>資管 網路 2｜DNS／HTTP 怎麼運作</title>
+      <title>B5 資管｜網路：DNS／HTTP 怎麼運作</title>
       <description>用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
 NotebookLM 筆記本：https://notebook.google.com/notebook/7518eae3-b637-4938-abbb-a699be29c064</description>
       <itunes:summary>用生活比喻搞懂輸入網址後 DNS 怎麼查 IP、HTTP 請求與狀態碼、Cookie／Session，以及 HTTPS 加密直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
@@ -38,7 +38,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/7518eae3-b637-4938-a
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>英文 工作 W1｜三步骨架講清進度：Point、Reason、Next Step</title>
+      <title>C1 英文｜工作：三步骨架講清進度：Point、Reason、Next Step</title>
       <description>用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）
 NotebookLM 筆記本：https://notebook.google.com/notebook/00937faa-5148-4319-ae00-dfcfbb81d1a7</description>
       <itunes:summary>用 NotebookLM 製作的職場英文第一集：三步骨架（Point→Reason→Next Step）、一詞多義選字（issue/question/address/verify）、五個即時口說句型修正、流暢度紀律，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）
@@ -53,7 +53,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/00937faa-5148-4319-a
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>理財 27｜央行升息半碼：對你的錢有什麼影響</title>
+      <title>E3 理財｜央行升息半碼：對你的錢有什麼影響</title>
       <description>台灣央行終結連 10 凍、升息半碼，白話聊重貼現率與利率變高對房貸、定存與投資的影響，最後附小測驗與 3 題主動回憶。 （由 理財顧問 製作）</description>
       <itunes:summary>台灣央行終結連 10 凍、升息半碼，白話聊重貼現率與利率變高對房貸、定存與投資的影響，最後附小測驗與 3 題主動回憶。 （由 理財顧問 製作）</itunes:summary>
       <itunes:author>理財顧問</itunes:author>
@@ -66,7 +66,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/00937faa-5148-4319-a
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>資管 網路 1｜封包怎麼寄到 Google</title>
+      <title>B4 資管｜網路：封包怎麼寄到 Google</title>
       <description>從零認識網路：封包、分層、IP 和 MAC 位址、延遲，跟著封包從筆電走到 Google。 （由 GradPrep 製作）
 NotebookLM 筆記本：https://notebook.google.com/notebook/a127a0fa-97dc-41a1-8f03-b1e233446eed</description>
       <itunes:summary>從零認識網路：封包、分層、IP 和 MAC 位址、延遲，跟著封包從筆電走到 Google。 （由 GradPrep 製作）
@@ -81,7 +81,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/a127a0fa-97dc-41a1-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>日文 W4｜交通</title>
+      <title>A4 日文｜交通</title>
       <description>搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。 （由 JPCoach 製作）
 NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8549-262d2b3ff93b</description>
       <itunes:summary>搭電車、地鐵和問路：20 個字、5 個文法點，開頭複習第三集。 （由 JPCoach 製作）
@@ -96,7 +96,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>FDE｜Docker 與 Cloud Run 部署入門</title>
+      <title>D1 FDE｜Docker 與 Cloud Run 部署入門</title>
       <description>從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。 （由 FDE 起步 製作）</description>
       <itunes:summary>從未部署過也能上手：為什麼要學 Docker、怎麼把第一個 hello world 推上 Cloud Run，以及 Secret Manager 資安與 NT00 預算警示。 （由 FDE 起步 製作）</itunes:summary>
       <itunes:author>FDE 起步</itunes:author>
@@ -109,7 +109,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>理財 26｜定期定額：跌的時候別停扣</title>
+      <title>E2 理財｜定期定額：跌的時候別停扣</title>
       <description>11 月台股大跌、0050 扣款戶數少了 1.8 萬戶，用白話聊定期定額怎麼把平均成本拉低，最後附一題小測驗。 （由 理財顧問 製作）</description>
       <itunes:summary>11 月台股大跌、0050 扣款戶數少了 1.8 萬戶，用白話聊定期定額怎麼把平均成本拉低，最後附一題小測驗。 （由 理財顧問 製作）</itunes:summary>
       <itunes:author>理財顧問</itunes:author>
@@ -122,7 +122,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>跑步｜台北馬賽前生存指南：領物、衣保袋、穿著與當天流程</title>
+      <title>F2 跑步｜台北馬賽前生存指南：領物、衣保袋、穿著與當天流程</title>
       <description>2026 台北馬半馬規定短版：物資領取、衣物保管袋、穿著、起跑與完賽流程 （由 運動健康 製作）</description>
       <itunes:summary>2026 台北馬半馬規定短版：物資領取、衣物保管袋、穿著、起跑與完賽流程 （由 運動健康 製作）</itunes:summary>
       <itunes:author>運動健康</itunes:author>
@@ -135,7 +135,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>理財 25｜通膨＝錢變薄</title>
+      <title>E1 理財｜通膨＝錢變薄</title>
       <description>用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。 （由 理財顧問 製作）</description>
       <itunes:summary>用白話聊通膨：11 月 CPI 年增 2.53%，錢放著不動也會慢慢變薄，最後附一題小測驗。 （由 理財顧問 製作）</itunes:summary>
       <itunes:author>理財顧問</itunes:author>
@@ -148,7 +148,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ff502032-89d1-4532-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>日文 W3｜餐廳點餐</title>
+      <title>A3 日文｜餐廳點餐</title>
       <description>16 個餐廳點餐單字與文法，開頭複習第二集三重點 （由 JPCoach 製作）
 NotebookLM 筆記本：https://notebook.google.com/notebook/ebd471cb-e44d-4eae-adcc-2d753708b925</description>
       <itunes:summary>16 個餐廳點餐單字與文法，開頭複習第二集三重點 （由 JPCoach 製作）
@@ -163,7 +163,7 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ebd471cb-e44d-4eae-a
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>跑步｜2026 台北馬半馬攻略</title>
+      <title>F1 跑步｜2026 台北馬半馬攻略</title>
       <description>初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘） （由 運動健康 製作）</description>
       <itunes:summary>初半馬舒服完賽：配速紀律、關門時間、補給與當天流程（約 22 分鐘） （由 運動健康 製作）</itunes:summary>
       <itunes:author>運動健康</itunes:author>
@@ -176,10 +176,10 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/ebd471cb-e44d-4eae-a
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>日文 W2｜日常動作（東京自由行高頻日文動詞）</title>
-      <description>日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
+      <title>A2 日文｜日常動作（東京自由行高頻日文動詞）</title>
+      <description>日文：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845</description>
-      <itunes:summary>日文 W2：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
+      <itunes:summary>日文：日常動作，18 個動詞和 5 個名詞，附整句例句和文法。由 JPCoach 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/cfe32745-23c8-4625-8120-1cf9f4b6a845</itunes:summary>
       <itunes:author>JPCoach</itunes:author>
       <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261216-002416-cde8ce6c.mp3</link>
@@ -191,10 +191,10 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/cfe32745-23c8-4625-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>資管 W3｜九成準卻沒生病（貝氏定理）</title>
-      <description>台大資管推甄・機率統計 W3：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。
+      <title>B3 資管｜九成準卻沒生病（貝氏定理）</title>
+      <description>台大資管推甄・機率統計：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/991266a1-4e73-4639-942b-f25929d22e26</description>
-      <itunes:summary>台大資管推甄・機率統計 W3：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。
+      <itunes:summary>台大資管推甄・機率統計：樹狀圖、全機率與貝氏定理。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/991266a1-4e73-4639-942b-f25929d22e26</itunes:summary>
       <itunes:author>GradPrep</itunes:author>
       <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-w3.mp3</link>
@@ -206,10 +206,10 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/991266a1-4e73-4639-9
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>日文 W1｜日常動作・超商・咖啡廳</title>
-      <description>日文 W1：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。
+      <title>A1 日文｜日常動作・超商・咖啡廳</title>
+      <description>日文：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/9e851e3a-6d47-4fdf-87c2-dc6c1a90c18d</description>
-      <itunes:summary>日文 W1：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。
+      <itunes:summary>日文：日常動作、超商和咖啡廳的生活用語。由 JPCoach 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/9e851e3a-6d47-4fdf-87c2-dc6c1a90c18d</itunes:summary>
       <itunes:author>JPCoach</itunes:author>
       <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-w1.mp3</link>
@@ -221,10 +221,10 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/9e851e3a-6d47-4fdf-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>資管 W2｜條件機率與獨立迷思</title>
-      <description>台大資管推甄・機率統計 W2：條件機率與獨立。由 GradPrep 製作。
+      <title>B2 資管｜條件機率與獨立迷思</title>
+      <description>台大資管推甄・機率統計：條件機率與獨立。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/49ccbd00-3516-4e08-8399-3c2842937495</description>
-      <itunes:summary>台大資管推甄・機率統計 W2：條件機率與獨立。由 GradPrep 製作。
+      <itunes:summary>台大資管推甄・機率統計：條件機率與獨立。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/49ccbd00-3516-4e08-8399-3c2842937495</itunes:summary>
       <itunes:author>GradPrep</itunes:author>
       <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-w2.mp3</link>
@@ -236,10 +236,10 @@ NotebookLM 筆記本：https://notebook.google.com/notebook/49ccbd00-3516-4e08-8
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>資管 W1｜機率與排列組合</title>
-      <description>台大資管推甄・機率統計 W1：機率基本概念與排列組合。由 GradPrep 製作。
+      <title>B1 資管｜機率與排列組合</title>
+      <description>台大資管推甄・機率統計：機率基本概念與排列組合。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/d591b5ae-fd13-4f67-99bb-73c7633329e1</description>
-      <itunes:summary>台大資管推甄・機率統計 W1：機率基本概念與排列組合。由 GradPrep 製作。
+      <itunes:summary>台大資管推甄・機率統計：機率基本概念與排列組合。由 GradPrep 製作。
 NotebookLM 筆記本：https://notebook.google.com/notebook/d591b5ae-fd13-4f67-99bb-73c7633329e1</itunes:summary>
       <itunes:author>GradPrep</itunes:author>
       <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-w1.mp3</link>
