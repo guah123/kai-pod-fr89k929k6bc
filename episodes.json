@@ -232,6 +232,18 @@
       "sha256": "e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f",
       "source_sha256": "e8b675557beed91e968a18e66aacb87a5e124c3fd3ac9f91e47717534177c53f",
       "notebook_url": "https://notebook.google.com/notebook/e1024b64-ed50-4acb-a259-6141fc137af5"
+    },
+    {
+      "id": "encoach-20261223-025301-45cca381",
+      "title": "C3 英文｜句型：動詞後面別漏受詞和介系詞",
+      "bot": "ENCoach",
+      "description": "針對即時口說最容易掉的小零件：及物動詞後補回受詞（log it）、provide someone with something、prevent／stop／keep someone from doing something，用跑步、寫歌、日本旅行與面試情境對照錯句和正確句，結尾含三題主動回憶與 15 秒空白。",
+      "file": "episodes/encoach-20261223-025301-45cca381.mp3",
+      "pub_date": "2026-12-23T02:53:01+08:00",
+      "duration_seconds": 1168.17,
+      "guid": "sha256-45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea",
+      "sha256": "45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea",
+      "source_sha256": "45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea"
     }
   ]
 }
