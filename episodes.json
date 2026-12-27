@@ -256,6 +256,19 @@
       "guid": "sha256-51e7503a75b40d7c1719b801a95addc6df465724e601655b6f5a32512b26e6d0",
       "sha256": "51e7503a75b40d7c1719b801a95addc6df465724e601655b6f5a32512b26e6d0",
       "source_sha256": "5ae4d79a9a003cb9982370be96797f345522ee650714c168ebc3b6c1b523ecd8"
+    },
+    {
+      "id": "jpcoach-20261227-131616-b81f150e",
+      "title": "A6 日文｜飯店入住",
+      "bot": "JPCoach",
+      "description": "飯店入住櫃檯報到、寄放行李、房間鑰匙與早餐時間，10個高頻單字加2個輕量句型",
+      "file": "episodes/jpcoach-20261227-131616-b81f150e.mp3",
+      "pub_date": "2026-12-27T13:16:16+08:00",
+      "duration_seconds": 948.48,
+      "guid": "sha256-b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30",
+      "sha256": "b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30",
+      "source_sha256": "b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30",
+      "notebook_url": "https://notebook.google.com/notebook/eef1d837-8b89-4281-936a-8952f8850b95"
     }
   ]
 }

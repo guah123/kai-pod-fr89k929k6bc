@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:04:17 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:16:35 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A6 日文｜飯店入住</title>
+      <description>飯店入住櫃檯報到、寄放行李、房間鑰匙與早餐時間，10個高頻單字加2個輕量句型 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/eef1d837-8b89-4281-936a-8952f8850b95</description>
+      <itunes:summary>飯店入住櫃檯報到、寄放行李、房間鑰匙與早餐時間，10個高頻單字加2個輕量句型 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/eef1d837-8b89-4281-936a-8952f8850b95</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261227-131616-b81f150e.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261227-131616-b81f150e.mp3" length="11382117" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30</guid>
+      <pubDate>Sun, 27 Dec 2026 13:16:16 +0800</pubDate>
+      <itunes:duration>0:15:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>G1 雜談｜熱力學辦同學會：化工系畢業十年的接龍僵局與反轉</title>
       <description>整理 Threads 十二段故事：化工系畢業十年同學會的群組接龍僵局、反應工程的多重穩態與遲滯現象分析，以及最後的製程放大反轉。 （由 Billy 製作）</description>
