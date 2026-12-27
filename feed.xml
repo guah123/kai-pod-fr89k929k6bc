@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:53:08 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:04:17 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>G1 雜談｜熱力學辦同學會：化工系畢業十年的接龍僵局與反轉</title>
+      <description>整理 Threads 十二段故事：化工系畢業十年同學會的群組接龍僵局、反應工程的多重穩態與遲滯現象分析，以及最後的製程放大反轉。 （由 Billy 製作）</description>
+      <itunes:summary>整理 Threads 十二段故事：化工系畢業十年同學會的群組接龍僵局、反應工程的多重穩態與遲滯現象分析，以及最後的製程放大反轉。 （由 Billy 製作）</itunes:summary>
+      <itunes:author>Billy</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/billy-20261227-120347-51e7503a.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/billy-20261227-120347-51e7503a.mp3" length="14671131" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-51e7503a75b40d7c1719b801a95addc6df465724e601655b6f5a32512b26e6d0</guid>
+      <pubDate>Sun, 27 Dec 2026 12:03:47 +0800</pubDate>
+      <itunes:duration>0:20:23</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>C3 英文｜句型：動詞後面別漏受詞和介系詞</title>
       <description>針對即時口說最容易掉的小零件：及物動詞後補回受詞（log it）、provide someone with something、prevent／stop／keep someone from doing something，用跑步、寫歌、日本旅行與面試情境對照錯句和正確句，結尾含三題主動回憶與 15 秒空白。 （由 ENCoach 製作）</description>

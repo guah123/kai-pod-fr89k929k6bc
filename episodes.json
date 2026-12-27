@@ -244,6 +244,18 @@
       "guid": "sha256-45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea",
       "sha256": "45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea",
       "source_sha256": "45cca38114864d7fa1b470b56f97c0d862f4eb2680a06fe6303c49951f73ffea"
+    },
+    {
+      "id": "billy-20261227-120347-51e7503a",
+      "title": "G1 雜談｜熱力學辦同學會：化工系畢業十年的接龍僵局與反轉",
+      "bot": "Billy",
+      "description": "整理 Threads 十二段故事：化工系畢業十年同學會的群組接龍僵局、反應工程的多重穩態與遲滯現象分析，以及最後的製程放大反轉。",
+      "file": "episodes/billy-20261227-120347-51e7503a.mp3",
+      "pub_date": "2026-12-27T12:03:47+08:00",
+      "duration_seconds": 1222.557,
+      "guid": "sha256-51e7503a75b40d7c1719b801a95addc6df465724e601655b6f5a32512b26e6d0",
+      "sha256": "51e7503a75b40d7c1719b801a95addc6df465724e601655b6f5a32512b26e6d0",
+      "source_sha256": "5ae4d79a9a003cb9982370be96797f345522ee650714c168ebc3b6c1b523ecd8"
     }
   ]
 }
