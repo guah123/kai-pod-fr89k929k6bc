@@ -269,6 +269,19 @@
       "sha256": "b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30",
       "source_sha256": "b81f150e9863f44c700751fceacfaae5acd27b5a9cf759f19c73593852768c30",
       "notebook_url": "https://notebook.google.com/notebook/eef1d837-8b89-4281-936a-8952f8850b95"
+    },
+    {
+      "id": "gradprep-20261229-224815-853a6535",
+      "title": "B6 資管｜中獎五百，平均卻倒貼五毛（期望值與變異數）",
+      "bot": "GradPrep",
+      "description": "看一個不確定的結果，要同時問長期平均多少（期望值）和起伏多大（變異數）：從彩券、硬幣、捷運路線建立直覺，結尾附 3 題 15 秒主動回憶。",
+      "file": "episodes/gradprep-20261229-224815-853a6535.mp3",
+      "pub_date": "2026-12-29T22:48:15+08:00",
+      "duration_seconds": 631.667,
+      "guid": "sha256-853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c",
+      "sha256": "853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c",
+      "source_sha256": "853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c",
+      "notebook_url": "https://notebook.google.com/notebook/73b4cd18-2e0c-4536-af1b-8afc6305bbab"
     }
   ]
 }

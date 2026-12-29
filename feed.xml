@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:16:35 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:50:34 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>B6 資管｜中獎五百，平均卻倒貼五毛（期望值與變異數）</title>
+      <description>看一個不確定的結果，要同時問長期平均多少（期望值）和起伏多大（變異數）：從彩券、硬幣、捷運路線建立直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/73b4cd18-2e0c-4536-af1b-8afc6305bbab</description>
+      <itunes:summary>看一個不確定的結果，要同時問長期平均多少（期望值）和起伏多大（變異數）：從彩券、硬幣、捷運路線建立直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/73b4cd18-2e0c-4536-af1b-8afc6305bbab</itunes:summary>
+      <itunes:author>GradPrep</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261229-224815-853a6535.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/gradprep-20261229-224815-853a6535.mp3" length="7580360" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c</guid>
+      <pubDate>Tue, 29 Dec 2026 22:48:15 +0800</pubDate>
+      <itunes:duration>0:10:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>A6 日文｜飯店入住</title>
       <description>飯店入住櫃檯報到、寄放行李、房間鑰匙與早餐時間，10個高頻單字加2個輕量句型 （由 JPCoach 製作）
