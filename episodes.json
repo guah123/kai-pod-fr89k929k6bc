@@ -282,6 +282,19 @@
       "sha256": "853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c",
       "source_sha256": "853a6535a2e992fd0a477852421f81067a8c129b00858b8b577d89cc45ce903c",
       "notebook_url": "https://notebook.google.com/notebook/73b4cd18-2e0c-4536-af1b-8afc6305bbab"
+    },
+    {
+      "id": "jpcoach-20261229-233352-0b46ab74",
+      "title": "A7 日文｜在地小餐館",
+      "bot": "JPCoach",
+      "description": "拉麵店、定食屋用點餐機買餐券、選份量、找座位與要水，9個實用詞",
+      "file": "episodes/jpcoach-20261229-233352-0b46ab74.mp3",
+      "pub_date": "2026-12-29T23:33:52+08:00",
+      "duration_seconds": 880.614,
+      "guid": "sha256-0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51",
+      "sha256": "0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51",
+      "source_sha256": "0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51",
+      "notebook_url": "https://notebook.google.com/notebook/6c4be2d0-32d7-4774-9d73-83e25cc6dadc"
     }
   ]
 }

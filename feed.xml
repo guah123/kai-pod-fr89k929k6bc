@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Tue, 29 Dec 2026 22:50:34 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:34:20 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A7 日文｜在地小餐館</title>
+      <description>拉麵店、定食屋用點餐機買餐券、選份量、找座位與要水，9個實用詞 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/6c4be2d0-32d7-4774-9d73-83e25cc6dadc</description>
+      <itunes:summary>拉麵店、定食屋用點餐機買餐券、選份量、找座位與要水，9個實用詞 （由 JPCoach 製作）
+NotebookLM 筆記本：https://notebook.google.com/notebook/6c4be2d0-32d7-4774-9d73-83e25cc6dadc</itunes:summary>
+      <itunes:author>JPCoach</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261229-233352-0b46ab74.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/jpcoach-20261229-233352-0b46ab74.mp3" length="10567724" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51</guid>
+      <pubDate>Tue, 29 Dec 2026 23:33:52 +0800</pubDate>
+      <itunes:duration>0:14:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>B6 資管｜中獎五百，平均卻倒貼五毛（期望值與變異數）</title>
       <description>看一個不確定的結果，要同時問長期平均多少（期望值）和起伏多大（變異數）：從彩券、硬幣、捷運路線建立直覺，結尾附 3 題 15 秒主動回憶。 （由 GradPrep 製作）
