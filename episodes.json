@@ -295,6 +295,19 @@
       "sha256": "0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51",
       "source_sha256": "0b46ab745b059387634e90bcaa4552458041df58dc6cf222ea6a84a4c5310d51",
       "notebook_url": "https://notebook.google.com/notebook/6c4be2d0-32d7-4774-9d73-83e25cc6dadc"
+    },
+    {
+      "id": "jpcoach-20270101-214036-02a1cee2",
+      "title": "A8 日文｜酒吧聊天",
+      "bot": "JPCoach",
+      "description": "在東京的在地小酒吧點生啤酒、乾杯、說一樣的、再來一杯，再跟吧台旁剛認識的人聊出身、工作和興趣，10 個單字，結尾三題主動回憶。",
+      "file": "episodes/jpcoach-20270101-214036-02a1cee2.mp3",
+      "pub_date": "2027-01-01T21:40:36+08:00",
+      "duration_seconds": 798.981,
+      "guid": "sha256-02a1cee2353b4439043efb5fe7611dd36e0dce0723066772790dcfebe2997467",
+      "sha256": "02a1cee2353b4439043efb5fe7611dd36e0dce0723066772790dcfebe2997467",
+      "source_sha256": "4568bd3fa94c87c2f808f2ebda87de43f6b5e106342729f328e8fd0b43f25ae6",
+      "notebook_url": "https://notebook.google.com/notebook/8f52c5fd-d15e-4981-a73e-534301000ac0"
     }
   ]
 }
