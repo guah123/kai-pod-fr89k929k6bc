@@ -6,7 +6,7 @@
     <atom:link href="https://guah123.github.io/kai-pod-fr89k929k6bc/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</description>
     <language>zh-tw</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:41:26 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:03:12 +0800</lastBuildDate>
     <itunes:author>Kai</itunes:author>
     <itunes:summary>Kai 的各個助手用 NotebookLM 製作的學習 podcast，集中在這一個私人訂閱裡。</itunes:summary>
     <itunes:owner>
@@ -22,6 +22,19 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>H1 運勢｜1/4–1/10 星象：日常節奏重開機、慢下來的花錢決定</title>
+      <description>用 Kai 的本命盤看 1/4–1/10 行運：新月落第 6 宮適合開始一個溫和新習慣，火星 1/10 轉逆行提醒花錢慢一點決定，照工作、金錢、感情、家庭、健康整理具體情境，結尾三題主動回憶。 （由 靜心師父 製作）</description>
+      <itunes:summary>用 Kai 的本命盤看 1/4–1/10 行運：新月落第 6 宮適合開始一個溫和新習慣，火星 1/10 轉逆行提醒花錢慢一點決定，照工作、金錢、感情、家庭、健康整理具體情境，結尾三題主動回憶。 （由 靜心師父 製作）</itunes:summary>
+      <itunes:author>靜心師父</itunes:author>
+      <link>https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-9b6cb4-20270102-110254-f20a4d27.mp3</link>
+      <enclosure url="https://guah123.github.io/kai-pod-fr89k929k6bc/episodes/bot-9b6cb4-20270102-110254-f20a4d27.mp3" length="5244485" type="audio/mpeg"/>
+      <guid isPermaLink="false">sha256-f20a4d273f0814341ca57c9bbd0504acc7e56641f1aa660bc6dea20064335abb</guid>
+      <pubDate>Sat, 02 Jan 2027 11:02:54 +0800</pubDate>
+      <itunes:duration>0:07:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>A8 日文｜酒吧聊天</title>
       <description>在東京的在地小酒吧點生啤酒、乾杯、說一樣的、再來一杯，再跟吧台旁剛認識的人聊出身、工作和興趣，10 個單字，結尾三題主動回憶。 （由 JPCoach 製作）
